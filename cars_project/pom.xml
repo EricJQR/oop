@@ -10,4 +10,5 @@
         <maven.compiler.release>26</maven.compiler.release>
         <exec.mainClass>com.mycompany.cars_project.Cars_project</exec.mainClass>
     </properties>
+    <name>cars-project</name>
 </project>
